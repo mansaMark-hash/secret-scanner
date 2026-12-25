@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.env
+.env.*
+!.env.example
+scan-report.json
+dist/
+build/
