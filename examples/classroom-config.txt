@@ -1,0 +1,5 @@
+# Deliberately fake classroom sample; never enter real credentials here.
+password="NOT_A_REAL_PASSWORD_42"
+API_KEY="NOT_A_REAL_API_KEY_42"
+password=changeme
+project_name="secret-scanner-demo"
